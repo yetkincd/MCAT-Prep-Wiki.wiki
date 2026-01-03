@@ -2,8 +2,9 @@
   - Exam Parts 
     - [[Biological and Biochemical Foundations of Living Systems]]
     - [[Chemical and Physical Foundations of Biological Systems]]
-    -
-    -
+    - [[Psychological, Social, and Biological Foundations of Behavior]]
+
+    - [[Critical Analysis and Reasoning Skills]]
   - Skills
     - [[Skill 1]]
     - [[Skill 2]]
