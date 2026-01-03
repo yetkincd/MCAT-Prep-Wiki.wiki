@@ -5,7 +5,9 @@ The content categories for this foundational concept include:
 
 ## 1A. [[Structure and function of proteins and their constituent amino acids]].
 
-- [[Amino Acids]]
+- [[Amino Acids]] (BC, OC)
+
+- [[Protein Structure]]  (BIO, BC, OC)
 
 
 
