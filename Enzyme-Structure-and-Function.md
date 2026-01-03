@@ -16,6 +16,6 @@
 
 ## Coenzymes
 
-  - Water-soluble vitamins
+## Water-soluble [[vitamin]]s
 
-- Effects of local conditions on enzyme activity
+# Effects of local conditions on [[enzyme]] activity
