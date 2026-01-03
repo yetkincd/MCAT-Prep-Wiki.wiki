@@ -2,6 +2,11 @@
   - Exam Parts 
     - [[Biological and Biochemical Foundations of Living Systems]]
       - [[Foundational Concept 1]]
+        - [[Amino Acids]] (BC, OC)
+
+        - [[Protein Structure]] (BIO, BC, OC)
+
+        - [[Nonenzymatic Protein Function]] (BIO, BC)
       - [[Foundational Concept 2]]
       - [[Foundational Concept 3]]
     - [[Chemical and Physical Foundations of Biological Systems]]
