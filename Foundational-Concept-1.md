@@ -11,6 +11,9 @@ The content categories for this foundational concept include:
 
 - [[Nonenzymatic Protein Function]] (BIO, BC)
 
+- [[Enzyme Structure and Function]] (BIO, BC)
+
+- [[Control of Enzyme Activity]] (BIO, BC)
 
 ## 1B. [[Transmission of genetic information from the gene to the protein]].
 
