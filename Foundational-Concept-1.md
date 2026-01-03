@@ -9,7 +9,7 @@ The content categories for this foundational concept include:
 
 - [[Protein Structure]]  (BIO, BC, OC)
 
-
+- [[Nonenzymatic Protein Function]] (BIO, BC)
 
 
 ## 1B. [[Transmission of genetic information from the gene to the protein]].
