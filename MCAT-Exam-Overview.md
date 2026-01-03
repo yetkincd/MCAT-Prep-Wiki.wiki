@@ -37,6 +37,17 @@
 
   - Reasoning about data and drawing conclusions from them.
 
+## Abbreviations
+
+- BC: first-semester biochemistry
+
+- BIO: two-semester sequence of introductory biology
+
+- GC: two-semester sequence of general chemistry
+
+- OC: two-semester sequence of organic chemistry
+
+
 # Knowledge needed for MCAT
 
 ## Math
