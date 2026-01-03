@@ -3,10 +3,15 @@ Biomolecules have unique properties that determine how they contribute to the st
 
 The content categories for this foundational concept include:
 
-1A. [[Structure and function of proteins and their constituent amino acids]].
+## 1A. [[Structure and function of proteins and their constituent amino acids]].
 
-1B. [[Transmission of genetic information from the gene to the protein]].
+- [[Amino Acids]]
 
-1C. [[Transmission of heritable information from generation to generation and the processes that increase genetic diversity]].
 
-1D. [[Principles of bioenergetics and fuel molecule metabolism]].
+
+
+## 1B. [[Transmission of genetic information from the gene to the protein]].
+
+## 1C. [[Transmission of heritable information from generation to generation and the processes that increase genetic diversity]].
+
+## 1D. [[Principles of bioenergetics and fuel molecule metabolism]].
