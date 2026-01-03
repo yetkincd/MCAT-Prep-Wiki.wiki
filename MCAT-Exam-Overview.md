@@ -16,17 +16,20 @@
 
   - Identifying the relationships between closely related concepts.
 
+
 2. Scientific Reasoning and Problem-Solving
 
   - Reasoning about scientific principles, theories, and models.
 
   -  Analyzing and evaluating scientific explanations and predictions.
 
+
 3. Reasoning About the Design and Execution of Research
 
   - Demonstrating understanding of important components of scientific research
 
   - Reasoning about ethical issues in research.
+
 
 4. Data-Based and Statistical Reasoning
 
