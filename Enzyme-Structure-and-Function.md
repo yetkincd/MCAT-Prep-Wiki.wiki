@@ -1,20 +1,20 @@
-- Function of enzymes in catalyzing biological reactions
+# Function of [[enzyme]]s in catalyzing biological [[reaction]]s
 
-- Enzyme classification by reaction type
+# [[Enzyme]] classification by [[reaction]] type
 
-- Reduction of activation energy
+# [[Reduction]] of [[activation energy]]
 
-- Substrates and enzyme specificity
+# [[Substrate]]s and [[enzyme]] specificity
 
-- Active Site Model
+# Active Site Model
 
-- Induced-Fit Model
+# Induced-Fit Model
 
-- Mechanism of catalysis
+# Mechanism of [[catalysis]]
 
-  - Cofactors
+## Cofactors
 
-  - Coenzymes
+## Coenzymes
 
   - Water-soluble vitamins
 
