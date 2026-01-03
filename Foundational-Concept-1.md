@@ -17,6 +17,8 @@ The content categories for this foundational concept include:
 
 ## 1B. [[Transmission of genetic information from the gene to the protein]].
 
+(see pg 29)
+
 ## 1C. [[Transmission of heritable information from generation to generation and the processes that increase genetic diversity]].
 
 ## 1D. [[Principles of bioenergetics and fuel molecule metabolism]].
